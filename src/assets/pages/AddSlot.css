@@ -1,0 +1,91 @@
+
+.admin-form {
+    max-width: 500px;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-family: 'Inter', sans-serif;
+}
+
+
+
+.admin-form h2 {
+    margin: 0;
+    margin-bottom: 1rem;
+    color: #2d3748;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.admin-form input,
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+    box-sizing: border-box;
+    
+}
+
+
+.admin-form input:focus {
+    border-color: #667eea;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.admin-form button {
+    margin-top: 1rem;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.admin-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.admin-form button:active {
+    transform: translateY(0);
+}
+
+.back-btn {
+    align-self: flex-start;
+    padding: 6px 14px;
+    background-color: transparent;
+    color: #4a5568;
+    border: 1px solid #cbd5e0;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.back-btn:hover {
+    background-color: #f7fafc;
+    border-color: #a0aec0;
+    color: #2d3748;
+    transform: translateX(-3px);
+}
